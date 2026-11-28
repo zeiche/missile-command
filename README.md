@@ -30,6 +30,7 @@ Every machine:
 
 - **A, S, D** fire from the left, centre and right base (the cabinet's three buttons).
 - **1** starts a one-player game, **2** a two-player game.
+- Mouse is required.
 
 | Machine | Aiming | Other fire |
 |---|---|---|
