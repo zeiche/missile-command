@@ -25,15 +25,15 @@ Images below are from the Commodore 64 version.
 
 ## Controls
 
-What to plug in:
+On every machine **A, S, D** fire from the left, centre and right base, and **1** / **2** start a
+one- or two-player game.
 
-- **Commodore 64:** 1351 mouse in port 1, or a joystick in port 2.
-- **Atari 800:** a joystick in port 1, or a Trak-Ball (CX22) in port 2.
-- **Amiga, Atari ST, Linux, macOS, Windows:** a mouse (required).
-
-| Control | Effect |
-|---|---|
-| Mouse, Trak-Ball or joystick | Move the cursor |
-| A, S, D | Fire from the left, centre or right base |
-| Mouse button, Trak-Ball button or joystick fire | Fire from the nearest base |
-| 1 / 2 | Start a one- or two-player game |
+| Machine | Plug in | Fire from the nearest base | Other keys |
+|---|---|---|---|
+| Commodore 64 | 1351 mouse in port 1, or a joystick in port 2 | Mouse left button or joystick fire (mouse right button: the centre base) | |
+| Atari 800 / XL / XE | A joystick in port 1, or a Trak-Ball (CX22) in port 2 | Joystick fire or the Trak-Ball's button | Esc: start over |
+| Amiga | Mouse (required) | Left button or Space | Arrow keys move the cursor |
+| Atari ST | Mouse (required) | Left button or Space | Arrow keys move the cursor |
+| Linux | Mouse (required) | Click or Space | Alt+Enter or F11: full screen. 6: hide or show the control panel. 7: trackball-style mouse. Esc: quit |
+| macOS | Mouse (required) | Click | 6: hide or show the control panel. 7: trackball-style mouse |
+| Windows | Mouse (required); on a touch screen, the on-screen control panel | Click or Space | Alt+Enter or F11: full screen. 6: hide or show the control panel. 7: trackball-style mouse. Esc: quit |
