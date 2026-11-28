@@ -13,9 +13,9 @@ VirusTotal result.
 
 | Machine | File | How to start it |
 |---|---|---|
-| Commodore 64 | `missile-c64.prg` | `LOAD"*",8,1` from a disk, or run it from a cartridge / Ultimate menu |
-| Commodore 64 | `missile-c64.d64` | Disk image: `LOAD"*",8,1` then `RUN` |
-| Atari 800 / XL / XE | `missile-atari800.atr` | Boot the disk image (no BASIC needed) |
+| Commodore 64 | `missile-c64.prg` | Load it and `RUN` (it starts from a BASIC line), or run it from an Ultimate menu |
+| Commodore 64 | `missile-c64.d64` | Disk image: `LOAD"*",8` then `RUN` |
+| Atari 800 / XL / XE | `missile-atari800.atr` | Boot the disk image |
 | Amiga | `missile-amiga.adf` | Self-booting disk: insert and reset |
 | Atari ST | `missile-atarist.st` | Self-booting disk: the program starts from `\AUTO\` |
 | Linux x64 / arm64 | `missile-linux-x64`, `missile-linux-arm64` | `chmod +x` and run; nothing to install |
