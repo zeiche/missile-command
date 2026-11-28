@@ -10,7 +10,7 @@ Images below are from the Commodore 64 version.
 ![Title](screenshots/missile-c64-title.gif)
 ![Demo](screenshots/missile-c64-demo.gif)
 
-## The files
+## How to run
 
 | Machine | File | How to start it |
 |---|---|---|
