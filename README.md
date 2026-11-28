@@ -34,5 +34,5 @@ On every platform, KEYS fire from A (Alpha), S (Delta) and D (Omega) bases. SPAC
 | Amiga | Mouse (required) | Left button | Arrow keys move the cursor |
 | Atari ST | Mouse (required) | Left button | Arrow keys move the cursor |
 | Linux | Mouse (required) | Click | Alt+Enter or F11: full screen. 6: toggle the control panel. 7: trackball-style mouse. Esc: quit |
-| macOS | Mouse (required); on a touch screen, 8 or `--touch` gives the on-screen control panel | Click | 6: toggle the control panel. 7: trackball-style mouse. 8: touch on or off |
-| Windows | Mouse (required); on a touch screen, the on-screen control panel | Click | Alt+Enter or F11: full screen. 6: toggle the control panel. 7: trackball-style mouse. 8: touch on or off. Esc: quit |
+| macOS | Mouse (required); on a touch screen, 8 or `--touch` gives the on-screen control panel | Click | 6: toggle the control panel. 7: trackball-style mouse. 8: toggle touch |
+| Windows | Mouse (required); on a touch screen, the on-screen control panel | Click | Alt+Enter or F11: full screen. 6: toggle the control panel. 7: trackball-style mouse. 8: toggle touch. Esc: quit |
