@@ -45,4 +45,12 @@ A Windows screen that takes two or more fingers shows the touch control panel (`
 | `missile-windows-x64.exe` | `82a73c23b11d00fcbad6881d7016cb045733f11b636b65a0f8fc0dd85125db6c` | [1 of 74 engines flag it (APEX)](https://www.virustotal.com/gui/file/82a73c23b11d00fcbad6881d7016cb045733f11b636b65a0f8fc0dd85125db6c) |
 | `missile-windows-arm64.exe` | `750b8c760ef2592fdba6223c0199150af293453c52c9550c80b6299c9381e63d` | [0 of 74 engines flag it](https://www.virustotal.com/gui/file/750b8c760ef2592fdba6223c0199150af293453c52c9550c80b6299c9381e63d) |
 
+**Disclaimer, `missile-windows-x64.exe`:** one VirusTotal engine of 74 (APEX) flags this file as
+malicious; the other 73 do not. APEX's verdict is a heuristic score, not a match to known
+malware. The same flag appears on the build kit's empty template program, which contains no game
+code, and no change to the program was found that clears it. The exe is not code-signed. It is
+published as built, with its SHA-256 above so a copy can be checked against it. If you would
+rather not run a flagged file, use `missile-windows-arm64.exe` (no engine flags it) on an ARM
+PC, or another build. The files are provided as is, without warranty; run them at your own risk.
+
 Missile Command is a trademark of Atari. This is an unofficial conversion.
