@@ -33,6 +33,6 @@ On every platform, KEYS fire from A (Alpha), S (Delta) and D (Omega) bases. SPAC
 | Atari 800 / XL / XE | A joystick in port 1, or a Trak-Ball (CX22) in port 2 | Joystick fire or the Trak-Ball's button | Esc: start over |
 | Amiga | Mouse (required) | Left button | Arrow keys move the cursor |
 | Atari ST | Mouse (required) | Left button | Arrow keys move the cursor |
-| Linux | Mouse (required) | Click | Alt+Enter or F11: full screen. 6: hide or show the control panel. 7: trackball-style mouse. Esc: quit |
-| macOS | Mouse (required); on a touch screen, 8 or `--touch` gives the on-screen control panel | Click | 6: hide or show the control panel. 7: trackball-style mouse. 8: touch on or off |
-| Windows | Mouse (required); on a touch screen, the on-screen control panel | Click | Alt+Enter or F11: full screen. 6: hide or show the control panel. 7: trackball-style mouse. 8: touch on or off. Esc: quit |
+| Linux | Mouse (required) | Click | Alt+Enter or F11: full screen. 6: toggle the control panel. 7: trackball-style mouse. Esc: quit |
+| macOS | Mouse (required); on a touch screen, 8 or `--touch` gives the on-screen control panel | Click | 6: toggle the control panel. 7: trackball-style mouse. 8: touch on or off |
+| Windows | Mouse (required); on a touch screen, the on-screen control panel | Click | Alt+Enter or F11: full screen. 6: toggle the control panel. 7: trackball-style mouse. 8: touch on or off. Esc: quit |
