@@ -25,7 +25,7 @@ Images below are from the Commodore 64 version.
 
 ## Controls
 
-On every platform, KEYS fire from A (Alpha), S (Delta) and D (Omega) bases. SPACE fires from the base nearest the cursor (not yet on the Commodore 64). 1/2 starts one-player and two-player games, respectively.
+On every platform, KEYS fire from A (Alpha), S (Delta) and D (Omega) bases. SPACE fires from the base nearest the cursor. 1/2 starts one-player and two-player games, respectively.
 
 | Machine | Controller | Fire from the base nearest the cursor | Other keys |
 |---|---|---|---|
