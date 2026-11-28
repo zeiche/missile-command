@@ -12,7 +12,7 @@ Images below are from the Commodore 64 version.
 
 ## How to run
 
-| Machine | File | How to start it |
+| Platform | File | How to start it |
 |---|---|---|
 | Commodore 64 | `missile-c64.prg` | Load it, then `RUN` |
 | Commodore 64 | `missile-c64.d64` | Disk image: `LOAD"*",8` then `RUN` |
@@ -27,7 +27,7 @@ Images below are from the Commodore 64 version.
 
 On every platform, KEYS fire from A (Alpha), S (Delta) and D (Omega) bases. SPACE fires from the base nearest the cursor. 1/2 starts one-player and two-player games, respectively.
 
-| Machine | Controller | Fire from the base nearest the cursor | Other keys |
+| Platform | Controller | Fire from the base nearest the cursor | Other keys |
 |---|---|---|---|
 | Commodore 64 | 1351 mouse in port 1, or a joystick in port 2 | Mouse left button or joystick fire (mouse right button: the centre base) | |
 | Atari 800 / XL / XE | A joystick in port 1, or a Trak-Ball (CX22) in port 2 | Joystick fire or the Trak-Ball's button | Esc: start over |
