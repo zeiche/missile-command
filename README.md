@@ -3,8 +3,7 @@
 Atari's 1980 arcade game (Dave Theurer, Rich Adam), converted from the arcade program to
 seven machines. Ported by Claude and zeiche.
 
-Download from [Releases](../../releases). Each release lists every file's SHA-256 and its
-VirusTotal result.
+Download from [Releases](../../releases).
 
 Images below are from the Commodore 64 version.
 
@@ -40,17 +39,3 @@ Every machine:
 | Linux, Windows, macOS | The cursor goes where the mouse points; **7** switches to trackball-style relative mouse | Click or Space: the nearest base. **6** hides or shows the control panel. Alt+Enter or F11 (or `--full`): full screen (Linux, Windows) |
 
 A Windows screen that takes two or more fingers shows the touch control panel (`--touch` forces it).
-
-## VirusTotal: the Windows release
-
-| File | SHA-256 | VirusTotal |
-|---|---|---|
-| `missile-windows-x64.exe` | `82a73c23b11d00fcbad6881d7016cb045733f11b636b65a0f8fc0dd85125db6c` | [1 of 74 engines flag it (APEX)](https://www.virustotal.com/gui/file/82a73c23b11d00fcbad6881d7016cb045733f11b636b65a0f8fc0dd85125db6c) |
-| `missile-windows-arm64.exe` | `750b8c760ef2592fdba6223c0199150af293453c52c9550c80b6299c9381e63d` | [0 of 74 engines flag it](https://www.virustotal.com/gui/file/750b8c760ef2592fdba6223c0199150af293453c52c9550c80b6299c9381e63d) |
-
-**Disclaimer, `missile-windows-x64.exe`:** one VirusTotal engine of 74 (APEX) flags this file as
-malicious; the other 73 do not. APEX's verdict is a heuristic score, not a match to known
-malware. A minimal test program built the same way, with no game code in it, is flagged the
-same way. The exe is not code-signed. It is published as built, with its SHA-256 above so a
-copy can be checked against it. The files are provided as is, without warranty; run them at
-your own risk.
