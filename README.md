@@ -6,6 +6,8 @@ seven machines. Ported by Claude and zeiche.
 Download from [Releases](../../releases). Each release lists every file's SHA-256 and its
 VirusTotal result.
 
+Images below are from the Commodore 64 version.
+
 ![Title](screenshots/missile-c64-title.gif)
 ![Demo](screenshots/missile-c64-demo.gif)
 
