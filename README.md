@@ -38,4 +38,11 @@ Every machine:
 
 A Windows screen that takes two or more fingers shows the touch control panel (`--touch` forces it).
 
+## VirusTotal: the Windows release
+
+| File | SHA-256 | VirusTotal |
+|---|---|---|
+| `missile-windows-x64.exe` | `82a73c23b11d00fcbad6881d7016cb045733f11b636b65a0f8fc0dd85125db6c` | [1 of 74 engines flag it (APEX)](https://www.virustotal.com/gui/file/82a73c23b11d00fcbad6881d7016cb045733f11b636b65a0f8fc0dd85125db6c) |
+| `missile-windows-arm64.exe` | `750b8c760ef2592fdba6223c0199150af293453c52c9550c80b6299c9381e63d` | [0 of 74 engines flag it](https://www.virustotal.com/gui/file/750b8c760ef2592fdba6223c0199150af293453c52c9550c80b6299c9381e63d) |
+
 Missile Command is a trademark of Atari. This is an unofficial conversion.
