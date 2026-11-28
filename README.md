@@ -25,17 +25,15 @@ Images below are from the Commodore 64 version.
 
 ## Controls
 
-Every machine:
+What to plug in:
 
-- **A, S, D** fire from the left, centre and right base (the cabinet's three buttons).
-- **1** starts a one-player game, **2** a two-player game.
-- Mouse is required.
+- **Commodore 64:** 1351 mouse in port 1, or a joystick in port 2.
+- **Atari 800:** a joystick in port 1, or a Trak-Ball (CX22) in port 2.
+- **Amiga, Atari ST, Linux, macOS, Windows:** a mouse (required).
 
-| Machine | Aiming | Other fire |
-|---|---|---|
-| Commodore 64 | 1351 mouse in port 1, or joystick in port 2 | Mouse left button / joystick fire: the nearest base; mouse right button: the centre |
-| Atari 800 | Trak-Ball (CX22) in port 1, or joystick in port 2 | Its button: the nearest base. Esc: cold start |
-| Amiga, Atari ST | Mouse (the trackball), or the arrow keys | Left button or Space: the nearest base |
-| Linux, Windows, macOS | The cursor goes where the mouse points; **7** switches to trackball-style relative mouse | Click or Space: the nearest base. **6** hides or shows the control panel. Alt+Enter or F11 (or `--full`): full screen (Linux, Windows) |
-
-A Windows screen that takes two or more fingers shows the touch control panel (`--touch` forces it).
+| Control | Effect |
+|---|---|
+| Mouse, Trak-Ball or joystick | Move the cursor |
+| A, S, D | Fire from the left, centre or right base |
+| Mouse button, Trak-Ball button or joystick fire | Fire from the nearest base |
+| 1 / 2 | Start a one- or two-player game |
