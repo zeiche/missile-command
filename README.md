@@ -14,18 +14,18 @@ Images below are from the Commodore 64 version.
 
 | Machine | File | How to start it |
 |---|---|---|
-| Commodore 64 | `missile-c64.prg` | Load it and `RUN` (it starts from a BASIC line), or run it from an Ultimate menu |
+| Commodore 64 | `missile-c64.prg` | Load it, then `RUN` |
 | Commodore 64 | `missile-c64.d64` | Disk image: `LOAD"*",8` then `RUN` |
-| Atari 800 / XL / XE | `missile-atari800.atr` | Boot the disk image |
-| Amiga | `missile-amiga.adf` | Self-booting disk: insert and reset |
-| Atari ST | `missile-atarist.st` | Self-booting disk: the program starts from `\AUTO\` |
+| Atari 800 / XL / XE | `missile-atari800.atr` | Self-booting disk: insert it and switch on |
+| Amiga | `missile-amiga.adf` | Self-booting disk: insert it and switch on |
+| Atari ST | `missile-atarist.st` | Self-booting disk: insert it and switch on |
 | Linux x64 / arm64 | `missile-linux-x64`, `missile-linux-arm64` | `chmod +x` and run; nothing to install |
 | macOS | `missile-mac-unsigned.zip` | Unzip; the app is not signed by a developer certificate, so the first time: Control-click it, choose Open, then Open again |
 | Windows x64 / arm64 | `missile-windows-x64.exe`, `missile-windows-arm64.exe` | Run the exe |
 
 ## Controls
 
-On every platform, KEYS fire from A (Alpha), S (Delta) and D (Omega) bases. 1/2 starts one-player and two-player games, respectively. SPACE fires from the base nearest the cursor (not yet on the Commodore 64).
+On every platform, KEYS fire from A (Alpha), S (Delta) and D (Omega) bases. SPACE fires from the base nearest the cursor (not yet on the Commodore 64). 1/2 starts one-player and two-player games, respectively.
 
 | Machine | Controller | Fire from the base nearest the cursor | Other keys |
 |---|---|---|---|
