@@ -25,8 +25,7 @@ Images below are from the Commodore 64 version.
 
 ## Controls
 
-On every machine **A, S, D** fire from the left, centre and right base, and **1** / **2** start a
-one- or two-player game.
+On every platform, KEYS fire from A (Alpha), S (Delta) and D (Omega) bases. 1/2 starts one-player and two-player games, respectively.
 
 | Machine | Plug in | Fire from the nearest base | Other keys |
 |---|---|---|---|
